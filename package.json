@@ -1,0 +1,17 @@
+{
+  "name": "backend-learning",
+  "version": "1.0.0",
+  "description": "Learning Backend from scratch to advance Level",
+  "keywords": [
+    "Javascript",
+    "Backend",
+    "learning"
+  ],
+  "license": "ISC",
+  "author": "Harshith",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
